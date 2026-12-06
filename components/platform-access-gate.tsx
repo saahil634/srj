@@ -714,7 +714,18 @@ export function PlatformAccessGate({ children }: { children: ReactNode }) {
                 <div className="srj-scrollbar max-h-[52vh] overflow-y-auto pr-4">
                   <div className="space-y-6 text-[0.95rem] leading-7 text-ink/88 md:text-[1rem]">
                   {noticeCopy.intro ? (
-                    <p>{renderNoticeText(noticeCopy.intro, { contactEmail: noticeCopy.contactEmail })}</p>
+                    <p>
+                      {renderNoticeText(noticeCopy.intro, { contactEmail: noticeCopy.contactEmail })}{" "}
+                      <a
+                        href={noticeCopy.approvalLetterUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold text-ink underline decoration-ember/70 underline-offset-4 transition hover:text-ember"
+                      >
+                        {noticeCopy.approvalLetterLabel}
+                        <span className="sr-only"> (opens in a new window)</span>
+                      </a>
+                    </p>
                   ) : null}
 
                     {noticeCopy.body.slice(0, 3).map((term) => (
