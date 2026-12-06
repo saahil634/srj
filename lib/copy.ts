@@ -467,7 +467,7 @@ export const demoCopy = {
       approvalLetterUrl: "https://drive.google.com/file/d/1RssNtyY5U8mGB9IarhwCKLhV_SVUFhA7/view?usp=sharing",
       approvalLetterLabel: "View the IRB approval letter",
       intro:
-        "This SRJ website is currently a work in progress. This study received Institutional Review Board (IRB) approval on June 17, 2026. If you received access from the site administrator and agree to the terms and conditions below, you may use this site for academic review, testing, and evaluation only. All data collected during this pilot period will be deleted by the site administrator and will not be part of the research study.",
+        "This SRJ website is currently a work in progress. This study received Institutional Review Board (IRB) approval on June 17, 2026. If you received access from the site administrator and agree to the terms and conditions below, you may use this site for academic review, testing, and evaluation only.",
       uploadBullets: [
         "You may upload images, short-form audio or video, PDF files, and TXT documents to create an \"SRJ package.\" The maximum storage limit is 4 MB per session.",
         "You may create your own \"SRJ-access keys\" and add new metadata layers to package files that support them.",
@@ -489,7 +489,7 @@ export const demoCopy = {
       contactEmail: "turamp@washington.edu",
     },
     terms: [
-      "This SRJ website is currently a work in progress. This study received Institutional Review Board (IRB) approval on June 17, 2026. If you received access from the site administrator and agree to the terms and conditions below, you may use this site for academic review, testing, and evaluation only. All data collected during this pilot period will be deleted by the site administrator and will not be part of the research study.",
+      "This SRJ website is currently a work in progress. This study received Institutional Review Board (IRB) approval on June 17, 2026. If you received access from the site administrator and agree to the terms and conditions below, you may use this site for academic review, testing, and evaluation only.",
       "Formal participant enrollment has begun. To request a formal invitation or share feedback, please email the site administrator, Turam Purty, at turamp@washington.edu.",
       "This website is part of a research project titled \"Data Sovereignty in the Age of Gen-AI\" at the University of Washington, Seattle. The goal is to evaluate technical solutions that can protect digital assets, such as e-publications and online datasets, from unsupervised access, misuse, misrepresentation, and misappropriation.",
       "This research experience is intended for Indigenous and non-Native scholars who are interested in publishing their data through websites, mobile applications, and AI tools while protecting it from unsupervised access, reuse, and sharing.",
