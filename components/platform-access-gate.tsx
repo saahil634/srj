@@ -793,6 +793,21 @@ export function PlatformAccessGate({ children }: { children: ReactNode }) {
                     Continue to access authentication
                   </button>
                 </div>
+
+                <div className="flex justify-end pt-1" aria-label="Turam Purty, The Dragonfly Catcher">
+                  <div className="flex items-center gap-2.5 text-[#936749]">
+                    <svg className="h-7 w-9 shrink-0" viewBox="0 0 64 48" aria-hidden="true" focusable="false">
+                      <g fill="currentColor">
+                        <path d="M30 16C21 5 3 1 3 8c0 6 17 11 27 11M34 16C43 5 61 1 61 8c0 6-17 11-27 11M29 21C17 16 6 20 8 25c3 5 15 2 21-1M35 21C47 16 58 20 56 25c-3 5-15 2-21-1" />
+                        <circle cx="32" cy="12" r="3" />
+                        <path d="M30 15h4v17q0 10-3 14l-1-1q2-6 0-13z" />
+                      </g>
+                    </svg>
+                    <span className="text-sm font-semibold text-ink sm:text-base">
+                      Turam Purty, <em className="font-serif font-normal">The Dragonfly Catcher</em>
+                    </span>
+                  </div>
+                </div>
               </div>
             </section>
           ) : (
